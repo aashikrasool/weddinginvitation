@@ -46,22 +46,22 @@
     .name-highlight {
       position: absolute;
       inset: 0;
-      background: url("invitation-qr.jpg") center / 100% 100% no-repeat;
+      background: url("invitation-handwritten.jpg") center / 100% 100% no-repeat;
       opacity: 0;
       pointer-events: none;
     }
     @media (prefers-reduced-motion: no-preference) {
       .opening-active .card { background: #fff; }
       .opening-active .artwork { mask: url(#name-cutouts); }
-      .groom { --top: 39%; --bottom: 56%; }
-      .bride { --top: 47.4%; --bottom: 46.5%; }
+      .groom { --top: 30.8%; --bottom: 60.3%; }
+      .bride { --top: 43.6%; --bottom: 45.7%; }
       .opened .name-highlight { animation: reveal-name .85s ease-out both; }
       .opened .groom { animation-delay: .1s; }
       .opened .bride { animation-delay: .55s; }
     }
     @keyframes reveal-name {
-      from { opacity: 1; clip-path: inset(var(--top) 84% var(--bottom) 16%); }
-      to { opacity: 1; clip-path: inset(var(--top) 16% var(--bottom) 16%); }
+      from { opacity: 1; clip-path: inset(var(--top) 85% var(--bottom) 15%); }
+      to { opacity: 1; clip-path: inset(var(--top) 15% var(--bottom) 15%); }
     }
     .actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin-top: 20px; }
     .actions a, .seal { border: 1px solid #ac873e; border-radius: 999px; padding: 12px 20px; font: inherit; text-decoration: none; }
@@ -149,8 +149,8 @@
   <svg width="0" height="0" aria-hidden="true" style="position:absolute">
     <mask id="name-cutouts" maskContentUnits="objectBoundingBox">
       <rect width="1" height="1" fill="white"/>
-      <rect x=".16" y=".39" width=".68" height=".05" fill="black"/>
-      <rect x=".16" y=".474" width=".68" height=".061" fill="black"/>
+      <rect x=".15" y=".308" width=".7" height=".089" fill="black"/>
+      <rect x=".15" y=".436" width=".7" height=".107" fill="black"/>
     </mask>
   </svg>
   <section class="opening" id="opening" aria-label="Waleema invitation opening" hidden>
@@ -164,13 +164,13 @@
 
   <main id="invitation" tabindex="-1">
     <div class="card">
-    <img class="artwork" src="invitation-qr.jpg" width="1600" height="2240"
+    <img class="artwork" src="invitation-handwritten.jpg" width="1600" height="2240"
       alt="In the name of Allah, the Most Gracious, the Most Merciful. Mr. M. H. M. Jismy and Mrs. Farzana Jismy request the pleasure of your presence at the Waleema of their beloved son Aashik Rasool and Fathima Rukaiya, daughter of Al-Haj M. J. M. Rilwan and Hajani M. M. F. Simna Rilwan. In Sha Allah. Saturday, 26 December 2026, at Majestic Banquet Hall, Dharga Town. Luncheon from 12.30 p.m. onwards. May Allah bless you, shower His blessings upon you, and join you together in goodness. No. 47, Military Road, Dharga Town. +94 77 277 5393.">
       <span class="name-highlight groom" aria-hidden="true"></span>
       <span class="name-highlight bride" aria-hidden="true"></span>
     </div>
     <nav class="actions" aria-label="Venue and contact">
-      <a href="invitation-qr.jpg" target="_blank" rel="noopener">View full-size card and QR code</a>
+      <a href="invitation-handwritten.jpg" target="_blank" rel="noopener">View full-size card and QR code</a>
       <a href="https://www.google.com/maps/dir/?api=1&amp;destination=Majestic+Banquet+Hall%2C+No.+47+Military+Road%2C+Dharga+Town%2C+Sri+Lanka" target="_blank" rel="noopener noreferrer">Get directions</a>
       <a href="tel:+94772775393">Call the venue</a>
     </nav>
